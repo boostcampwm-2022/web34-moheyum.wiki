@@ -1,5 +1,3 @@
-# Ground rule
-
 ## Commit Convention
 
 커밋 형식
