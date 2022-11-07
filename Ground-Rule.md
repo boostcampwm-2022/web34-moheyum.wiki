@@ -36,8 +36,6 @@ ex)
 
 이외에 레포지토리 전체에 해당하는 경우는 영역 표시 X
 
-![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/f5974a28-993d-49fa-aa2d-b449d2f9bb5b/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221107%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221107T043601Z&X-Amz-Expires=86400&X-Amz-Signature=ee1aec3c87da5224534ba7ac3bb708ab7c1292241d39665c92eeed3c6ed19f22&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22Untitled.png%22&x-id=GetObject)
-
 ## Branch 전략
 
 - main
