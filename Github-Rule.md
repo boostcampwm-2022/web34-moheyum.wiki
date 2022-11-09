@@ -49,6 +49,7 @@ https://github.com/marketplace/actions/delete-merged-branch
 
 ## Refs.
 ```
+```
 
 #### bug
 
