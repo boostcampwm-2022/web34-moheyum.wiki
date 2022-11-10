@@ -19,9 +19,6 @@
 
 PR 후 삭제
 
--> GITHUB action으로 브랜치 자동 삭제 안 되나ㅏ??
-delete merged branch 이런거 있을거같은데..
-
 https://github.com/marketplace/actions/delete-merged-branch
 
 
