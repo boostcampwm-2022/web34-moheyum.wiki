@@ -34,18 +34,17 @@ https://github.com/marketplace/actions/delete-merged-branch
 * frontend
 * backend
 
-### 템플릿
+### issue 템플릿
 
 #### feature
+``` markdown
+- 이슈 이름
 
-# 이슈 이름
+- 이슈가 다루는 문제
 
-## 이슈가 다루는 문제
+- 학습한 내용
 
-## 학습 내용
-
-## Refs.
-```
+- Refs. (레퍼런스)
 ```
 
 #### bug
@@ -69,15 +68,11 @@ PR 확인한 사람은 리뷰어로 등록
 * ISSUE 마다 겪은 문제들 **이슈 안에 코멘트로 달기**
 > - PR 종속 문제는 어떻게 해결?
 > > - 곧바로 PR 요청
-> > - 실무에서 어떤지 멘토님에게 질문
-> > - CI 테스트 문제도 멘토님에게 질문
-> > - 처음에는 코드 대격변 일어나면서 테스트 코드도 막 바뀌지 않나?  
 
 ### 라벨링
 
 issue와 동일
 
-### 템플릿
 
 ## feature 관리 전략
 
