@@ -38,13 +38,13 @@ https://github.com/marketplace/actions/delete-merged-branch
 
 #### feature
 ``` markdown
-- 이슈 이름
+# 이슈 이름
 
-- 이슈가 다루는 문제
+## 이슈가 다루는 문제
 
-- 학습한 내용
+## 학습한 내용
 
-- Refs. (레퍼런스)
+### Refs. (레퍼런스)
 ```
 
 #### bug
