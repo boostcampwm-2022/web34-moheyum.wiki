@@ -14,3 +14,8 @@
 - [Day04](https://github.com/boostcampwm-2022/web34-moheyum/wiki/1%EC%A3%BC%EC%B0%A8-Day04)
 - [Day05](https://github.com/boostcampwm-2022/web34-moheyum/wiki/1%EC%A3%BC%EC%B0%A8-Day05)
 </details>
+
+# 회고
+- Week01
+  - [팀](https://polarlsm.notion.site/1-fab937fef12f47999e06a89359f168a9)
+  - [개인](https://polarlsm.notion.site/1-4a92ed4aa6864a5fab8eaafd9a577d90)
