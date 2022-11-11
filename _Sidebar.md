@@ -16,6 +16,10 @@
 </details>
 
 # 회고
-- Week01
-  - [팀](https://polarlsm.notion.site/1-fab937fef12f47999e06a89359f168a9)
-  - [개인](https://polarlsm.notion.site/1-4a92ed4aa6864a5fab8eaafd9a577d90)
+<details>
+<summary>1주차</summary>
+
+- [팀](https://polarlsm.notion.site/1-fab937fef12f47999e06a89359f168a9)
+- [개인](https://polarlsm.notion.site/1-4a92ed4aa6864a5fab8eaafd9a577d90)
+
+</details>
