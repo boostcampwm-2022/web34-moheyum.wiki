@@ -1,18 +1,17 @@
 # Ground Rule
-- [Team Rule](https://github.com/boostcampwm-2022/web34-moheyum/wiki/Team-Rule)
-- [협업 방식](https://github.com/boostcampwm-2022/web34-moheyum/wiki/%ED%98%91%EC%97%85-%EB%B0%A9%EC%8B%9D)
-- [Github Rule](https://github.com/boostcampwm-2022/web34-moheyum/wiki/Github-Rule)
-- [Commit Convention](https://github.com/boostcampwm-2022/web34-moheyum/wiki/Commit-Convention)
+- [Team Rule](https://polarlsm.notion.site/Team-Rule-ac9b4372ef5a483d84d0c9e4454eafeb)
+- [Github Rule](https://polarlsm.notion.site/Github-Rule-fbf84fc25c704b53be8fa3bb9d414f5a)
+- [Commit Convention](https://polarlsm.notion.site/Commit-Convention-9c505170d2a84052a88ee28b1a88c032)
 
 # 스크럼 회의록
 <details>
 <summary>1주차</summary>
 
-- [Day01](https://github.com/boostcampwm-2022/web34-moheyum/wiki/1%EC%A3%BC%EC%B0%A8-Day01)
-- [Day02](https://github.com/boostcampwm-2022/web34-moheyum/wiki/1%EC%A3%BC%EC%B0%A8-Day02)
-- [Day03](https://github.com/boostcampwm-2022/web34-moheyum/wiki/1%EC%A3%BC%EC%B0%A8-Day03)
-- [Day04](https://github.com/boostcampwm-2022/web34-moheyum/wiki/1%EC%A3%BC%EC%B0%A8-Day04)
-- [Day05](https://github.com/boostcampwm-2022/web34-moheyum/wiki/1%EC%A3%BC%EC%B0%A8-Day05)
+- [Day01](https://polarlsm.notion.site/Day-01-5b592bf85f7f4d87b63da2789e53cd40)
+- [Day02](https://polarlsm.notion.site/Day-02-5281088a34de468ba0fb09bf9f2ba547)
+- [Day03](https://polarlsm.notion.site/Day-03-56021baa80ee49179ecb2358926553a3)
+- [Day04](https://polarlsm.notion.site/Day-04-546981cef8fc49dabe1684dbc1c9a20a)
+- [Day05](https://polarlsm.notion.site/Day-05-274405c38da6416485c7475de2dd4cd5)
 </details>
 
 # 회고
