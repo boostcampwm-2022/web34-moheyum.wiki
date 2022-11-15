@@ -14,6 +14,14 @@
 - [Day05](https://polarlsm.notion.site/Day-05-274405c38da6416485c7475de2dd4cd5)
 </details>
 
+<details>
+<summary>2주차</summary>
+
+- [Day01](https://polarlsm.notion.site/Day-01-95a2550b6bfa462bba0e30f770d87973)
+- [Day02](https://polarlsm.notion.site/Day02-b64184e14a1643e6a2c0414928ee3234)
+
+</details>
+
 # 회고
 <details>
 <summary>1주차</summary>
