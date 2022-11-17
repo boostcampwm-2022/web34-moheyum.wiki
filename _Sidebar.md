@@ -1,9 +1,10 @@
-# Ground Rule
+# [Moheyum Wiki](https://polarlsm.notion.site/Moheyum-4c54f7ce6bc348bd84121578d4079b50)
+## Ground Rule
 - [Team Rule](https://polarlsm.notion.site/Team-Rule-ac9b4372ef5a483d84d0c9e4454eafeb)
 - [Github Rule](https://polarlsm.notion.site/Github-Rule-fbf84fc25c704b53be8fa3bb9d414f5a)
 - [Commit Convention](https://polarlsm.notion.site/Commit-Convention-9c505170d2a84052a88ee28b1a88c032)
 
-# 스크럼 회의록
+## 스크럼 회의록
 <details>
 <summary>1주차</summary>
 
@@ -24,7 +25,7 @@
 
 </details>
 
-# 회고
+## 회고
 <details>
 <summary>1주차</summary>
 
@@ -33,10 +34,10 @@
 
 </details>
 
-# 학습 정리
+## 학습 정리
 
 - [2주차](https://polarlsm.notion.site/2-6adad991dc3c47e0881d62505fc62e30)
 
-# 트러블 슈팅
+## 트러블 슈팅
 
 - [2주차](https://polarlsm.notion.site/2-23ced76027d34fda9bb9d6200ec4e611)
