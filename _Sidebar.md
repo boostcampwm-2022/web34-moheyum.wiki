@@ -32,3 +32,11 @@
 - [개인](https://polarlsm.notion.site/1-4a92ed4aa6864a5fab8eaafd9a577d90)
 
 </details>
+
+# 학습 정리
+
+- [2주차](https://polarlsm.notion.site/2-6adad991dc3c47e0881d62505fc62e30)
+
+# 트러블 슈팅
+
+- [2주차](https://polarlsm.notion.site/2-23ced76027d34fda9bb9d6200ec4e611)
