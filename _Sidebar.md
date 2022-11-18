@@ -40,7 +40,6 @@
 
 </details>
 
-https://polarlsm.notion.site/Moheyum-4c54f7ce6bc348bd84121578d4079b50
 
 ## 학습 정리
 
