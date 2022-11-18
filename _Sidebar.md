@@ -33,6 +33,7 @@
 - [개인](https://polarlsm.notion.site/1-4a92ed4aa6864a5fab8eaafd9a577d90)
 
 </details>
+<details>
 <summary>2주차</summary>
 
 - [팀](https://polarlsm.notion.site/Moheyum-4c54f7ce6bc348bd84121578d4079b50)
