@@ -37,6 +37,7 @@
 <summary>2주차</summary>
 
 - [팀](https://polarlsm.notion.site/Moheyum-4c54f7ce6bc348bd84121578d4079b50)
+- [개인](https://polarlsm.notion.site/2-d174be88584c4911b6dc2e8506b26f5e)
 
 </details>
 
