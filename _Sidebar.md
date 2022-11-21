@@ -16,19 +16,19 @@
 </details>
 
 <details>
-<summary>3주차</summary>
-
-- [Day01](https://polarlsm.notion.site/Day-01-535da146c17e405782c44927b560befd)
-
-</details>
-
-<details>
 <summary>2주차</summary>
 
 - [Day01](https://polarlsm.notion.site/Day-01-95a2550b6bfa462bba0e30f770d87973)
 - [Day02](https://polarlsm.notion.site/Day02-b64184e14a1643e6a2c0414928ee3234)
 - [Day03](https://polarlsm.notion.site/Day-03-686e7095f04f426e8d945577a01ea4d1)
 - [Day04](https://polarlsm.notion.site/Day-04-e60eb9e0f14c4a27826a1b6acb8abc8f)
+
+</details>
+
+<details>
+<summary>3주차</summary>
+
+- [Day01](https://polarlsm.notion.site/Day-01-535da146c17e405782c44927b560befd)
 
 </details>
 
