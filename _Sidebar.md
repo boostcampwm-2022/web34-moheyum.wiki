@@ -29,6 +29,7 @@
 <summary>3주차</summary>
 
 - [Day01](https://polarlsm.notion.site/Day-01-535da146c17e405782c44927b560befd)
+- [Day02](https://polarlsm.notion.site/Day-02-c5366587d6a54a859c83ebd2de19c6f3)
 
 </details>
 
