@@ -52,13 +52,7 @@
 </details>
 
 
-## 학습 정리
-
-- [2주차](https://polarlsm.notion.site/2-6adad991dc3c47e0881d62505fc62e30)
-
-## 트러블 슈팅
-
-- [2주차](https://polarlsm.notion.site/2-23ced76027d34fda9bb9d6200ec4e611)
+## [TIL](https://polarlsm.notion.site/TIL-07a41dada35841aeb396e9a73c14ff4e)
 
 ## 발표 자료
 - [1주차 설계 공유](https://polarlsm.notion.site/2022-11-11-0108c36f820846858e76dbc1d6963095)
