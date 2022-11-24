@@ -31,6 +31,8 @@
 - [Day01](https://polarlsm.notion.site/Day-01-535da146c17e405782c44927b560befd)
 - [Day02](https://polarlsm.notion.site/Day-02-c5366587d6a54a859c83ebd2de19c6f3)
 - [Day03](https://polarlsm.notion.site/Day03-ea23de7b202f4afc8f4d8902c0a3b428)
+- [Day04](https://polarlsm.notion.site/Day04-d1bdc050844c48fd83ef9a48955d43ce)
+
 </details>
 
 ## 회고
