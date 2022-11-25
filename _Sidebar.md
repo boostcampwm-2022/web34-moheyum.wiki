@@ -42,7 +42,8 @@
 - [팀](https://polarlsm.notion.site/1-fab937fef12f47999e06a89359f168a9)
 - [개인](https://polarlsm.notion.site/1-4a92ed4aa6864a5fab8eaafd9a577d90)
 
-</details>
+</details
+>
 <details>
 <summary>2주차</summary>
 
@@ -51,6 +52,13 @@
 
 </details>
 
+<details>
+<summary>3주차</summary>
+
+- [팀](https://polarlsm.notion.site/3-2d954729fc9948988e1a58e1f660d106)
+- [개인]
+
+</details>
 
 ## [TIL](https://polarlsm.notion.site/TIL-07a41dada35841aeb396e9a73c14ff4e)
 
