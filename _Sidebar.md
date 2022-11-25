@@ -56,7 +56,7 @@
 <summary>3주차</summary>
 
 - [팀](https://polarlsm.notion.site/3-2d954729fc9948988e1a58e1f660d106)
-- [개인]
+- [개인](https://polarlsm.notion.site/3-e307fc317eb444e98b54ac9497da5a6f)
 
 </details>
 
