@@ -34,6 +34,7 @@
 - [Day04](https://polarlsm.notion.site/Day04-d1bdc050844c48fd83ef9a48955d43ce)
 
 </details>
+<details>
 <summary>4주차</summary>
 
 - [Day01]
@@ -42,6 +43,7 @@
 - [Day04]
 
 </details>
+<details>
 <summary>5주차</summary>
 
 - [Day01]
@@ -74,12 +76,14 @@
 - [개인](https://polarlsm.notion.site/3-e307fc317eb444e98b54ac9497da5a6f)
 
 </details>
+<details>
 <summary>4주차</summary>
 
 - [팀]
 - [개인]
 
 </details>
+<details>
 <summary>5주차</summary>
 
 - [팀]
