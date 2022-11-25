@@ -52,6 +52,7 @@
 - [Day04]
 
 </details>
+
 ## 회고
 <details>
 <summary>1주차</summary>
@@ -90,6 +91,7 @@
 - [개인]
 
 </details>
+
 ## [TIL](https://polarlsm.notion.site/TIL-07a41dada35841aeb396e9a73c14ff4e)
 
 ## 발표 자료
