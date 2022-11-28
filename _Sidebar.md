@@ -37,7 +37,7 @@
 <details>
 <summary>4주차</summary>
 
-- [Day01]
+- [Day01](https://polarlsm.notion.site/Day01-65fbc31f428e4f37bf3e141897cd6529)
 - [Day02]
 - [Day03]
 - [Day04]
