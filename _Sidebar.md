@@ -81,7 +81,7 @@
 <summary>4주차</summary>
 
 - [팀](https://polarlsm.notion.site/4-6592bc8aaa94402d9b42a20cf397886a)
-- [개인]
+- [개인](https://polarlsm.notion.site/4-9e034ede90b347f7969bb68a596285db)
 
 </details>
 <details>
