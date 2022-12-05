@@ -46,7 +46,7 @@
 <details>
 <summary>5주차</summary>
 
-- [Day01]
+- [Day01](https://polarlsm.notion.site/Day01-1b3059caaa304a62b0413d43efad7e1f)
 - [Day02]
 - [Day03]
 - [Day04]
