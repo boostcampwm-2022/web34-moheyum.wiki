@@ -48,7 +48,7 @@
 
 - [Day01](https://polarlsm.notion.site/Day01-1b3059caaa304a62b0413d43efad7e1f)
 - [Day02](https://polarlsm.notion.site/Day02-811a05dfddc74247977d6df72faebc5d)
-- [Day03]
+- [Day03](https://polarlsm.notion.site/Day03-e56c5774c50a49e9a0c1ef67a9a05659)
 - [Day04]
 
 </details>
