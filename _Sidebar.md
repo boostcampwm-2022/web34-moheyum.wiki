@@ -87,8 +87,8 @@
 <details>
 <summary>5주차</summary>
 
-- [팀]
-- [개인]
+- [팀](https://polarlsm.notion.site/5-4eb1bb44338745cfb0e1c62347df8fbb)
+- [개인](https://polarlsm.notion.site/5-5294eade68a145cd9f283b7ca53ed92a)
 
 </details>
 
