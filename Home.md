@@ -1,8 +1,6 @@
 # <img src="https://user-images.githubusercontent.com/81913106/206893672-4ebced07-b6a2-4563-9951-d6add4a481fd.png" width="200" height="32"/>
 > 마크다운을 지원하는 SNS  
 모헤윰으로 당신의 일상을 공유해보세요.
-
-### 편하게 일상글을 쓰고, 공유할 수 있는 플랫폼 모헤윰입니다.
  
 
 ## 🎥 영상
