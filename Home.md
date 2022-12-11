@@ -2,6 +2,7 @@
 > 마크다운을 지원하는 SNS  
 모헤윰으로 당신의 일상을 공유해보세요.
  
+<br> 
 
 ## 🎥 영상
 
@@ -11,6 +12,7 @@ https://youtu.be/1vs4SEbdDDM
 
 ### 시연 영상
 
+<br> 
 
 ## 🔍 프로젝트 주요 기능
 
@@ -35,6 +37,7 @@ https://youtu.be/1vs4SEbdDDM
 <img src="https://user-images.githubusercontent.com/81913106/206894637-0d43e595-0038-4b58-847e-9ca8c6dde650.gif" width="500"/>|**무한 스크롤을 통한 뉴스피드 탐색** <br> <br> <li> 무한 스크롤로 뉴스피드 목록을 볼 수 있습니다.
 <img src="https://user-images.githubusercontent.com/81913106/206906737-da04e4e7-3780-47f7-a1a0-fec049849677.gif" width="500"/>|**반응형 UI**<br> <br> <li> 반응형 UI를 통해 좁은 폭의 화면에서도 불편함 없이 프로그램을 사용할 수 있습니다.
 
+<br> 
 
 ## 🛠️ 사용 기술
 
@@ -46,6 +49,7 @@ COMMON|![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescr
 INFRA|![NCloud](https://img.shields.io/badge/NCloud-green?logo=naver) ![Github Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=github%20actions&logoColor=white) ![PM2](https://img.shields.io/badge/PM2-2B037A?logo=pm2) ![NGINX](https://img.shields.io/badge/NGINX-009639?logo=nginx)
 TOOL|![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
 
+<br> 
 
 ## 📃 더 자세히 알고 싶으신가요?
 
@@ -54,6 +58,7 @@ TOOL|![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=whi
 - [학습 정리 및 문제 해결 과정](https://polarlsm.notion.site/TIL-07a41dada35841aeb396e9a73c14ff4e)
 - [백로그](https://github.com/orgs/boostcampwm-2022/projects/68/views/6)
 
+<br> 
 
 ## 👨‍👨‍👧‍👦 멤버
 
