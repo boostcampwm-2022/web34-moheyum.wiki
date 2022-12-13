@@ -57,7 +57,7 @@
 <summary>6주차</summary>
 
 - [Day01](https://polarlsm.notion.site/Day01-0b46d80c1ba64bc184d71780ddc7498f)
-- [Day02]
+- [Day02](https://polarlsm.notion.site/Day02-e50a7c165be64bfca37ba8a5e549cbb6)
 - [Day03]
 - [Day04]
 
