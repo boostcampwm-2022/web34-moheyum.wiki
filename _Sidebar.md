@@ -58,8 +58,8 @@
 
 - [Day01](https://polarlsm.notion.site/Day01-0b46d80c1ba64bc184d71780ddc7498f)
 - [Day02](https://polarlsm.notion.site/Day02-e50a7c165be64bfca37ba8a5e549cbb6)
-- [Day03]
-- [Day04]
+- [Day03](https://polarlsm.notion.site/Day03-f3ec1bdc13164530aee2043083f6d345)
+- [Day04](https://polarlsm.notion.site/Day04-d8ce0fa17ce849b493e8e0cc23e1947f)
 
 </details>
 
@@ -102,6 +102,14 @@
 
 </details>
 
+<details>
+<summary>6주차</summary>
+
+- [팀](https://polarlsm.notion.site/6-2246d26f1f8448819afb5a794d83806b)
+- [개인](https://polarlsm.notion.site/6-fff6cdd0c5564896951a5c88d17d5d0e)
+
+</details>
+
 ## [TIL](https://polarlsm.notion.site/TIL-07a41dada35841aeb396e9a73c14ff4e)
 
 ## 발표 자료
@@ -110,3 +118,4 @@
 - [3주차 데모 발표 자료](https://polarlsm.notion.site/2022-11-25-bc123fe89f5947b89f0434c693046e81)
 - [4주차 데모 발표 자료](https://polarlsm.notion.site/2022-12-02-12b682e8f8594704b5b56e35a9010fb0)
 - [5주차 데모 발표 자료](https://polarlsm.notion.site/2022-12-09-cddcca96712d42d1be56f9cb5af83658)
+- [6주차 데모 영상, 발표 자료](https://polarlsm.notion.site/cf35ebd9fbf146bc928b998004da1306)
